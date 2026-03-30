@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# HAR captures (large, may contain sensitive session data)
+*.har
+
+# Xcode
+safari/Max Ad Skipper.xcodeproj/xcuserdata/
+safari/Max Ad Skipper.xcodeproj/project.xcworkspace/xcuserdata/
+DerivedData/
+*.xcuserstate
+
+# Build artifacts
+build/
+*.app
+*.appex

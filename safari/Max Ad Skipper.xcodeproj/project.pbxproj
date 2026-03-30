@@ -1,0 +1,613 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9ACDF6662F7A18E600A391CE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ACDF6652F7A18E600A391CE /* AppDelegate.swift */; };
+		9ACDF66A2F7A18E600A391CE /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 9ACDF6682F7A18E600A391CE /* Main.html */; };
+		9ACDF66C2F7A18E600A391CE /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 9ACDF66B2F7A18E600A391CE /* Icon.png */; };
+		9ACDF66E2F7A18E600A391CE /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 9ACDF66D2F7A18E600A391CE /* Style.css */; };
+		9ACDF6702F7A18E600A391CE /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 9ACDF66F2F7A18E600A391CE /* Script.js */; };
+		9ACDF6722F7A18E600A391CE /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ACDF6712F7A18E600A391CE /* ViewController.swift */; };
+		9ACDF6752F7A18E600A391CE /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9ACDF6732F7A18E600A391CE /* Main.storyboard */; };
+		9ACDF6772F7A18E600A391CE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9ACDF6762F7A18E600A391CE /* Assets.xcassets */; };
+		9ACDF67E2F7A18E600A391CE /* Max Ad Skipper Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9ACDF67D2F7A18E600A391CE /* Max Ad Skipper Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		9ACDF6832F7A18E600A391CE /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ACDF6822F7A18E600A391CE /* SafariWebExtensionHandler.swift */; };
+		9ACDF6952F7A18E700A391CE /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 9ACDF68F2F7A18E700A391CE /* background.js */; };
+		9ACDF6962F7A18E700A391CE /* rules.json in Resources */ = {isa = PBXBuildFile; fileRef = 9ACDF6902F7A18E700A391CE /* rules.json */; };
+		9ACDF6972F7A18E700A391CE /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 9ACDF6912F7A18E700A391CE /* manifest.json */; };
+		9ACDF6992F7A18E700A391CE /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = 9ACDF6932F7A18E700A391CE /* content.js */; };
+		9ACDF69B2F7A18E700A391CE /* intercept.js in Resources */ = {isa = PBXBuildFile; fileRef = 9ACDF69C2F7A18E700A391CE /* intercept.js */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9ACDF67F2F7A18E600A391CE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9ACDF65A2F7A18E600A391CE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9ACDF67C2F7A18E600A391CE;
+			remoteInfo = "Max Ad Skipper Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9ACDF68A2F7A18E600A391CE /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				9ACDF67E2F7A18E600A391CE /* Max Ad Skipper Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		9ACDF6622F7A18E600A391CE /* Max Ad Skipper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Max Ad Skipper.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9ACDF6652F7A18E600A391CE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		9ACDF6692F7A18E600A391CE /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		9ACDF66B2F7A18E600A391CE /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		9ACDF66D2F7A18E600A391CE /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		9ACDF66F2F7A18E600A391CE /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		9ACDF6712F7A18E600A391CE /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		9ACDF6742F7A18E600A391CE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		9ACDF6762F7A18E600A391CE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9ACDF6782F7A18E600A391CE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		9ACDF67D2F7A18E600A391CE /* Max Ad Skipper Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Max Ad Skipper Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9ACDF6822F7A18E600A391CE /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		9ACDF6842F7A18E600A391CE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		9ACDF68F2F7A18E700A391CE /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = Resources/background.js; sourceTree = "<group>"; };
+		9ACDF6902F7A18E700A391CE /* rules.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = rules.json; path = Resources/rules.json; sourceTree = "<group>"; };
+		9ACDF6912F7A18E700A391CE /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = Resources/manifest.json; sourceTree = "<group>"; };
+		9ACDF6932F7A18E700A391CE /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = content.js; path = Resources/content.js; sourceTree = "<group>"; };
+		9ACDF69C2F7A18E700A391CE /* intercept.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = intercept.js; path = Resources/intercept.js; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9ACDF65F2F7A18E600A391CE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9ACDF67A2F7A18E600A391CE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9ACDF6592F7A18E600A391CE = {
+			isa = PBXGroup;
+			children = (
+				9ACDF6642F7A18E600A391CE /* Max Ad Skipper */,
+				9ACDF6812F7A18E600A391CE /* Max Ad Skipper Extension */,
+				9ACDF6632F7A18E600A391CE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9ACDF6632F7A18E600A391CE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9ACDF6622F7A18E600A391CE /* Max Ad Skipper.app */,
+				9ACDF67D2F7A18E600A391CE /* Max Ad Skipper Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9ACDF6642F7A18E600A391CE /* Max Ad Skipper */ = {
+			isa = PBXGroup;
+			children = (
+				9ACDF6652F7A18E600A391CE /* AppDelegate.swift */,
+				9ACDF6712F7A18E600A391CE /* ViewController.swift */,
+				9ACDF6732F7A18E600A391CE /* Main.storyboard */,
+				9ACDF6762F7A18E600A391CE /* Assets.xcassets */,
+				9ACDF6782F7A18E600A391CE /* Info.plist */,
+				9ACDF6672F7A18E600A391CE /* Resources */,
+			);
+			path = "Max Ad Skipper";
+			sourceTree = "<group>";
+		};
+		9ACDF6672F7A18E600A391CE /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				9ACDF6682F7A18E600A391CE /* Main.html */,
+				9ACDF66B2F7A18E600A391CE /* Icon.png */,
+				9ACDF66D2F7A18E600A391CE /* Style.css */,
+				9ACDF66F2F7A18E600A391CE /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		9ACDF6812F7A18E600A391CE /* Max Ad Skipper Extension */ = {
+			isa = PBXGroup;
+			children = (
+				9ACDF68E2F7A18E700A391CE /* Resources */,
+				9ACDF6822F7A18E600A391CE /* SafariWebExtensionHandler.swift */,
+				9ACDF6842F7A18E600A391CE /* Info.plist */,
+			);
+			path = "Max Ad Skipper Extension";
+			sourceTree = "<group>";
+		};
+		9ACDF68E2F7A18E700A391CE /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				9ACDF68F2F7A18E700A391CE /* background.js */,
+				9ACDF6902F7A18E700A391CE /* rules.json */,
+				9ACDF6912F7A18E700A391CE /* manifest.json */,
+				9ACDF6932F7A18E700A391CE /* content.js */,
+				9ACDF69C2F7A18E700A391CE /* intercept.js */,
+			);
+			name = Resources;
+			path = "Max Ad Skipper Extension";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9ACDF6612F7A18E600A391CE /* Max Ad Skipper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9ACDF68B2F7A18E600A391CE /* Build configuration list for PBXNativeTarget "Max Ad Skipper" */;
+			buildPhases = (
+				9ACDF65E2F7A18E600A391CE /* Sources */,
+				9ACDF65F2F7A18E600A391CE /* Frameworks */,
+				9ACDF6602F7A18E600A391CE /* Resources */,
+				9ACDF68A2F7A18E600A391CE /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9ACDF6802F7A18E600A391CE /* PBXTargetDependency */,
+			);
+			name = "Max Ad Skipper";
+			packageProductDependencies = (
+			);
+			productName = "Max Ad Skipper";
+			productReference = 9ACDF6622F7A18E600A391CE /* Max Ad Skipper.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9ACDF67C2F7A18E600A391CE /* Max Ad Skipper Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9ACDF6872F7A18E600A391CE /* Build configuration list for PBXNativeTarget "Max Ad Skipper Extension" */;
+			buildPhases = (
+				9ACDF6792F7A18E600A391CE /* Sources */,
+				9ACDF67A2F7A18E600A391CE /* Frameworks */,
+				9ACDF67B2F7A18E600A391CE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Max Ad Skipper Extension";
+			packageProductDependencies = (
+			);
+			productName = "Max Ad Skipper Extension";
+			productReference = 9ACDF67D2F7A18E600A391CE /* Max Ad Skipper Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9ACDF65A2F7A18E600A391CE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					9ACDF6612F7A18E600A391CE = {
+						CreatedOnToolsVersion = 26.4;
+					};
+					9ACDF67C2F7A18E600A391CE = {
+						CreatedOnToolsVersion = 26.4;
+					};
+				};
+			};
+			buildConfigurationList = 9ACDF65D2F7A18E600A391CE /* Build configuration list for PBXProject "Max Ad Skipper" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9ACDF6592F7A18E600A391CE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9ACDF6632F7A18E600A391CE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9ACDF6612F7A18E600A391CE /* Max Ad Skipper */,
+				9ACDF67C2F7A18E600A391CE /* Max Ad Skipper Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9ACDF6602F7A18E600A391CE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9ACDF66C2F7A18E600A391CE /* Icon.png in Resources */,
+				9ACDF6752F7A18E600A391CE /* Main.storyboard in Resources */,
+				9ACDF6702F7A18E600A391CE /* Script.js in Resources */,
+				9ACDF66A2F7A18E600A391CE /* Main.html in Resources */,
+				9ACDF6772F7A18E600A391CE /* Assets.xcassets in Resources */,
+				9ACDF66E2F7A18E600A391CE /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9ACDF67B2F7A18E600A391CE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9ACDF6952F7A18E700A391CE /* background.js in Resources */,
+				9ACDF6972F7A18E700A391CE /* manifest.json in Resources */,
+				9ACDF6962F7A18E700A391CE /* rules.json in Resources */,
+				9ACDF6992F7A18E700A391CE /* content.js in Resources */,
+				9ACDF69B2F7A18E700A391CE /* intercept.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9ACDF65E2F7A18E600A391CE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9ACDF6722F7A18E600A391CE /* ViewController.swift in Sources */,
+				9ACDF6662F7A18E600A391CE /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9ACDF6792F7A18E600A391CE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9ACDF6832F7A18E600A391CE /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9ACDF6802F7A18E600A391CE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9ACDF67C2F7A18E600A391CE /* Max Ad Skipper Extension */;
+			targetProxy = 9ACDF67F2F7A18E600A391CE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		9ACDF6682F7A18E600A391CE /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				9ACDF6692F7A18E600A391CE /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		9ACDF6732F7A18E600A391CE /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				9ACDF6742F7A18E600A391CE /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		9ACDF6852F7A18E600A391CE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9ACDF6862F7A18E600A391CE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		9ACDF6882F7A18E600A391CE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Max Ad Skipper Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Max Ad Skipper Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.maxadskipper.Max-Ad-Skipper.Extension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9ACDF6892F7A18E600A391CE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Max Ad Skipper Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Max Ad Skipper Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.maxadskipper.Max-Ad-Skipper.Extension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9ACDF68C2F7A18E600A391CE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Max Ad Skipper/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Max Ad Skipper";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.maxadskipper.Max-Ad-Skipper";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9ACDF68D2F7A18E600A391CE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Max Ad Skipper/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Max Ad Skipper";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.maxadskipper.Max-Ad-Skipper";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9ACDF65D2F7A18E600A391CE /* Build configuration list for PBXProject "Max Ad Skipper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9ACDF6852F7A18E600A391CE /* Debug */,
+				9ACDF6862F7A18E600A391CE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9ACDF6872F7A18E600A391CE /* Build configuration list for PBXNativeTarget "Max Ad Skipper Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9ACDF6882F7A18E600A391CE /* Debug */,
+				9ACDF6892F7A18E600A391CE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9ACDF68B2F7A18E600A391CE /* Build configuration list for PBXNativeTarget "Max Ad Skipper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9ACDF68C2F7A18E600A391CE /* Debug */,
+				9ACDF68D2F7A18E600A391CE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9ACDF65A2F7A18E600A391CE /* Project object */;
+}

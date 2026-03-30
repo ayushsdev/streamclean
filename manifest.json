@@ -1,0 +1,60 @@
+{
+  "manifest_version": 3,
+  "name": "Max Ad Skipper",
+  "version": "1.0.0",
+  "description": "Automatically skips ads on Max (HBO Max)",
+  "permissions": [
+    "declarativeNetRequest",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.max.com/*",
+    "*://*.hbomax.com/*",
+    "*://*.discomax.com/*",
+    "*://*.fwmrm.net/*",
+    "*://*.doubleclick.net/*",
+    "*://*.googlesyndication.com/*",
+    "*://*.adsafeprotected.com/*",
+    "*://*.innovid.com/*",
+    "*://*.ispot.tv/*",
+    "*://*.everesttech.net/*",
+    "*://*.adsrvr.org/*",
+    "*://*.brightline.tv/*",
+    "*://*.rokt.com/*",
+    "*://*.pippio.com/*",
+    "*://*.pix.pub/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "block_ad_domains",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.max.com/*",
+        "*://play.hbomax.com/*"
+      ],
+      "js": ["intercept.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "*://*.max.com/*",
+        "*://play.hbomax.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {}
+}
