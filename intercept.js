@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const TAG = "[MaxAdSkipper:page]";
+  const TAG = "[StreamClean:page]";
   const originalFetch = window.fetch;
 
   window.fetch = async function (...args) {
@@ -49,7 +49,7 @@
     if (breaks.length > 0) {
       console.log(TAG, "Ad breaks extracted:", breaks);
       window.postMessage(
-        { type: "MAX_AD_SKIPPER_BREAKS", adBreaks: breaks },
+        { type: "STREAMCLEAN_BREAKS", adBreaks: breaks },
         "*"
       );
     } else {

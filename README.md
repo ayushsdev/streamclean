@@ -1,4 +1,4 @@
-# Max Ad Skipper
+# StreamClean
 
 A browser extension that automatically skips ads on [Max](https://max.com) (formerly HBO Max). Works on both **Chrome** and **Safari**.
 
@@ -78,12 +78,12 @@ Ad tracking and analytics domains blocked by `rules.json` (video playback is una
 Open the browser's developer console while playing a video on max.com. You should see:
 
 ```
-[MaxAdSkipper:page] Fetch interceptor installed.
-[MaxAdSkipper] Initialized. Waiting for playbackInfo...
-[MaxAdSkipper:page] Ad breaks extracted: [{start: 0, end: 38.038}, ...]
-[MaxAdSkipper] Ad breaks loaded: [{start: 0, end: 38.038}, ...]
-[MaxAdSkipper] Video monitor started.
-[MaxAdSkipper] Ad break detected at 0.51s. Seeking to 38.14s
+[StreamClean:page] Fetch interceptor installed.
+[StreamClean] Initialized. Waiting for playbackInfo...
+[StreamClean:page] Ad breaks extracted: [{start: 0, end: 38.038}, ...]
+[StreamClean] Ad breaks loaded: [{start: 0, end: 38.038}, ...]
+[StreamClean] Video monitor started.
+[StreamClean] Ad break detected at 0.51s. Seeking to 38.14s
 ```
 
 If you don't see the "Fetch interceptor installed" message, the extension may not have permission to run on the page — check your browser's extension settings.

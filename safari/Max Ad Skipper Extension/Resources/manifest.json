@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Max Ad Skipper",
+  "name": "StreamClean",
   "version": "1.0.0",
-  "description": "Automatically skips ads on Max (HBO Max)",
+  "description": "Automatically skip ads on Max (HBO Max)",
   "permissions": [
     "declarativeNetRequest",
     "scripting",

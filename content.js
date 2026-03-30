@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const TAG = "[MaxAdSkipper]";
+  const TAG = "[StreamClean]";
   let adBreaks = [];
   let monitorInterval = null;
   let lastSeekTime = 0;
@@ -12,7 +12,7 @@
 
   window.addEventListener("message", function (event) {
     if (event.source !== window) return;
-    if (event.data?.type === "MAX_AD_SKIPPER_BREAKS") {
+    if (event.data?.type === "STREAMCLEAN_BREAKS") {
       adBreaks = event.data.adBreaks;
       console.log(TAG, "Ad breaks loaded:", adBreaks);
       startVideoMonitor();
